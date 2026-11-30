@@ -193,6 +193,5 @@ By combining data cleaning, analysis, and interactive visualization, this projec
 
 - **Name:** Suhana M V
 - **Role / Program:** Data Analytics
-- **GitHub:** Your GitHub Profile
 - **Project Category:** Data Analytics
 - **Programming Language:** Python
