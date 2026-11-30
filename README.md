@@ -192,6 +192,5 @@ By combining data cleaning, analysis, and interactive visualization, this projec
 ## 👤 Author
 
 - **Name:** Suhana M V
-- **Role / Program:** Data Analytics
 - **Project Category:** Data Analytics
-- **Programming Language:** Python
+
